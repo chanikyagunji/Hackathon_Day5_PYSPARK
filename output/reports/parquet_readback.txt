@@ -1,0 +1,38 @@
+fact_sales rows: 127030
+root
+ |-- order_id: string (nullable = true)
+ |-- product_id: string (nullable = true)
+ |-- customer_id: string (nullable = true)
+ |-- order_date: date (nullable = true)
+ |-- quantity: integer (nullable = true)
+ |-- unit_price: decimal(12,2) (nullable = true)
+ |-- discount: decimal(12,2) (nullable = true)
+ |-- channel: string (nullable = true)
+ |-- city: string (nullable = true)
+ |-- gross_amount: decimal(18,2) (nullable = true)
+ |-- discount_amount: decimal(18,2) (nullable = true)
+ |-- net_sales: decimal(18,2) (nullable = true)
+ |-- customer_name: string (nullable = true)
+ |-- customer_segment: string (nullable = true)
+ |-- customer_city: string (nullable = true)
+ |-- customer_matched: boolean (nullable = true)
+ |-- product_name: string (nullable = true)
+ |-- category: string (nullable = true)
+ |-- brand: string (nullable = true)
+ |-- product_matched: boolean (nullable = true)
+ |-- payment_state: string (nullable = true)
+ |-- delivery_status: string (nullable = true)
+ |-- delivery_days: integer (nullable = true)
+ |-- order_month: string (nullable = true)
+
+partitions: order_month=2026-01, order_month=2026-02, order_month=2026-03, order_month=2026-04, order_month=2026-05, order_month=2026-06, order_month=2026-07, order_month=2026-08, order_month=2026-09, order_month=2026-10, order_month=2026-11
++---------+----------+-----------+----------+--------+----------+--------+----------+---------+------------+---------------+---------+-------------+----------------+-------------+----------------+----------------+--------+-----+---------------+-------------+---------------+-------------+-----------+
+|order_id |product_id|customer_id|order_date|quantity|unit_price|discount|channel   |city     |gross_amount|discount_amount|net_sales|customer_name|customer_segment|customer_city|customer_matched|product_name    |category|brand|product_matched|payment_state|delivery_status|delivery_days|order_month|
++---------+----------+-----------+----------+--------+----------+--------+----------+---------+------------+---------------+---------+-------------+----------------+-------------+----------------+----------------+--------+-----+---------------+-------------+---------------+-------------+-----------+
+|O00000001|PR00168   |C001571    |2026-01-20|2       |4280.66   |428.07  |web       |Mumbai   |8561.32     |428.07         |8133.25  |Customer 1571|Consumer        |Mumbai       |true            |Sports item 168 |Sports  |Nova |true           |PAID         |DELIVERED      |7            |2026-01    |
+|O00000001|PR00244   |C001571    |2026-01-20|3       |532.38    |239.57  |web       |Mumbai   |1597.14     |239.57         |1357.57  |Customer 1571|Consumer        |Mumbai       |true            |Home item 244   |Home    |Apex |true           |PAID         |DELIVERED      |7            |2026-01    |
+|O00000001|PR00295   |C001571    |2026-01-20|1       |935.92    |140.39  |web       |Mumbai   |935.92      |140.39         |795.53   |Customer 1571|Consumer        |Mumbai       |true            |Sports item 295 |Sports  |Kiran|true           |PAID         |DELIVERED      |7            |2026-01    |
+|O00000002|PR00025   |C001372    |2026-09-03|2       |1991.11   |398.22  |mobile_app|Bengaluru|3982.22     |398.22         |3584.00  |Customer 1372|Consumer        |Bengaluru    |true            |Fashion item 25 |Fashion |Kiran|true           |PAID         |DELIVERED      |5            |2026-09    |
+|O00000002|PR00291   |C001372    |2026-09-03|2       |2189.96   |0.00    |mobile_app|Bengaluru|4379.92     |0.00           |4379.92  |Customer 1372|Consumer        |Bengaluru    |true            |Fashion item 291|Fashion |Orbit|true           |PAID         |DELIVERED      |5            |2026-09    |
++---------+----------+-----------+----------+--------+----------+--------+----------+---------+------------+---------------+---------+-------------+----------------+-------------+----------------+----------------+--------+-----+---------------+-------------+---------------+-------------+-----------+
+only showing top 5 rows

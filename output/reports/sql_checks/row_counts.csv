@@ -1,0 +1,4 @@
+table_name,rows
+silver_order_lines,127030
+fact_sales,127030
+rejected_order_lines,1872

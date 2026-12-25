@@ -1,0 +1,8 @@
+check,expected,actual,result
+fact_rows_equal_silver_lines,127030,127030,PASS
+net_sales_fact,557323001.66,557323001.66,PASS
+net_sales_daily,557323001.66,557323001.66,PASS
+net_sales_monthly,557323001.66,557323001.66,PASS
+net_sales_category_channel,557323001.66,557323001.66,PASS
+net_sales_order_grain,557323001.66,557323001.66,PASS
+order_grain_is_unique,60382,60382,PASS

@@ -1,0 +1,401 @@
+customer_id,customer_name,email,city,customer_segment,registration_date
+C001263,Customer 1263,customer1263@example.com,Bengaluru,Corporate,2023-03-19
+C007390,Customer 7390,customer7390@example.com,Tirupati,Premium,2024-09-04
+C006836,Customer 6836,customer6836@example.com,Bengaluru,Corporate,2023-07-31
+C004375,Customer 4375,customer4375@example.com,Delhi,Consumer,2025-02-25
+C000193,Customer 193,customer193@example.com,Mumbai,Corporate,2025-09-17
+C002142,Customer 2142,customer2142@example.com,Kolkata,Consumer,2023-11-04
+C007735,Customer 7735,customer7735@example.com,Bengaluru,Corporate,2025-07-22
+C000394,Customer 394,customer394@example.com,Delhi,Premium,2025-09-21
+C003077,Customer 3077,customer3077@example.com,Pune,Consumer,2023-08-12
+C006734,Customer 6734,customer6734@example.com,Tirupati,Consumer,2023-08-31
+C007189,Customer 7189,customer7189@example.com,Bengaluru,Corporate,2024-11-17
+C006058,Customer 6058,customer6058@example.com,Pune,Small Business,2024-08-21
+C002909,Customer 2909,customer2909@example.com,Bengaluru,Premium,2024-01-08
+C003295,Customer 3295,customer3295@example.com,Chennai,Small Business,2023-05-13
+C001639,Customer 1639,customer1639@example.com,Bengaluru,Corporate,2023-03-28
+C001065,Customer 1065,customer1065@example.com,Chennai,Corporate,2025-04-13
+C001531,Customer 1531,customer1531@example.com,Tirupati,Small Business,2025-10-03
+C006760,Customer 6760,customer6760@example.com,Tirupati,Premium,2023-04-13
+C007072,Customer 7072,customer7072@example.com,Chennai,Corporate,2023-01-02
+C006481,Customer 6481,customer6481@example.com,Delhi,Small Business,2023-12-08
+C007672,Customer 7672,customer7672@example.com,Bengaluru,Small Business,2023-08-21
+C000662,Customer 662,customer662@example.com,Bengaluru,Premium,2025-02-08
+C003618,Customer 3618,customer3618@example.com,Mumbai,Small Business,2025-03-28
+C000986,Customer 986,customer986@example.com,Tirupati,Consumer,2023-07-04
+C002123,Customer 2123,customer2123@example.com,Bengaluru,Premium,2024-08-31
+C002804,Customer 2804,customer2804@example.com,Mumbai,Consumer,2024-01-06
+C007753,Customer 7753,customer7753@example.com,Bengaluru,Premium,2024-08-04
+C002697,Customer 2697,customer2697@example.com,Tirupati,Consumer,2025-11-27
+C003095,Customer 3095,customer3095@example.com,Bengaluru,Small Business,2025-09-13
+C000562,Customer 562,customer562@example.com,Chennai,Premium,2025-05-06
+C005580,Customer 5580,customer5580@example.com,Delhi,Premium,2023-04-07
+C003605,Customer 3605,customer3605@example.com,Tirupati,Small Business,2025-04-23
+C002795,Customer 2795,customer2795@example.com,Bengaluru,Small Business,2023-02-17
+C005097,Customer 5097,customer5097@example.com,Mumbai,Premium,2023-08-30
+C005480,Customer 5480,customer5480@example.com,Bengaluru,Premium,2025-05-13
+C005461,Customer 5461,customer5461@example.com,Hyderabad,Small Business,2025-06-15
+C006934,Customer 6934,customer6934@example.com,Tirupati,Small Business,2023-04-23
+C000228,Customer 228,customer228@example.com,Bengaluru,Corporate,2025-12-06
+C002602,Customer 2602,customer2602@example.com,Mumbai,Premium,2025-10-07
+C002840,Customer 2840,customer2840@example.com,Hyderabad,Corporate,2023-09-16
+C005124,Customer 5124,customer5124@example.com,Mumbai,Premium,2024-07-27
+C002885,Customer 2885,customer2885@example.com,Hyderabad,Premium,2023-09-18
+C003600,Customer 3600,customer3600@example.com,Bengaluru,Corporate,2023-07-15
+C000472,Customer 472,customer472@example.com,Chennai,Small Business,2023-07-22
+C005824,Customer 5824,customer5824@example.com,Chennai,Consumer,2023-01-09
+C001036,Customer 1036,customer1036@example.com,Mumbai,Premium,2024-04-10
+C002901,Customer 2901,customer2901@example.com,Bengaluru,Premium,2023-10-27
+C007470,Customer 7470,customer7470@example.com,Tirupati,Consumer,2025-12-10
+C007021,Customer 7021,customer7021@example.com,Hyderabad,Consumer,2024-06-21
+C006697,Customer 6697,customer6697@example.com,Pune,Consumer,2025-08-20
+C003607,Customer 3607,customer3607@example.com,Bengaluru,Small Business,2023-01-12
+C007961,Customer 7961,customer7961@example.com,Delhi,Premium,2023-07-11
+C007885,Customer 7885,customer7885@example.com,Delhi,Consumer,2023-12-02
+C001741,Customer 1741,customer1741@example.com,Kolkata,Premium,2023-07-19
+C003231,Customer 3231,customer3231@example.com,Mumbai,Corporate,2025-10-09
+C007588,Customer 7588,customer7588@example.com,Bengaluru,Corporate,2023-12-11
+C005582,Customer 5582,customer5582@example.com,Bengaluru,Premium,2024-08-07
+C007733,Customer 7733,customer7733@example.com,Tirupati,Small Business,2025-10-30
+C000040,Customer 40,customer40@example.com,Delhi,Consumer,2023-11-10
+C005799,Customer 5799,customer5799@example.com,Bengaluru,Consumer,2023-02-01
+C006511,Customer 6511,customer6511@example.com,Bengaluru,Small Business,2025-10-10
+C006576,Customer 6576,customer6576@example.com,Delhi,Premium,2023-04-02
+C000656,Customer 656,customer656@example.com,Bengaluru,Consumer,2023-05-11
+C000752,Customer 752,customer752@example.com,Mumbai,Small Business,2023-07-29
+C007898,Customer 7898,customer7898@example.com,Bengaluru,Consumer,2024-10-06
+C001435,Customer 1435,customer1435@example.com,Delhi,Corporate,2023-12-24
+C007907,Customer 7907,customer7907@example.com,Mumbai,Corporate,2023-10-11
+C007093,Customer 7093,customer7093@example.com,Delhi,Premium,2023-09-21
+C007769,Customer 7769,customer7769@example.com,Tirupati,Premium,2023-05-30
+C001865,Customer 1865,customer1865@example.com,Tirupati,Premium,2024-01-24
+C002025,Customer 2025,customer2025@example.com,Bengaluru,Premium,2023-10-27
+C007912,Customer 7912,customer7912@example.com,Kolkata,Small Business,2025-10-06
+C006565,Customer 6565,customer6565@example.com,Pune,Consumer,2024-11-04
+C000695,Customer 695,customer695@example.com,Kolkata,Consumer,2024-03-09
+C003667,Customer 3667,customer3667@example.com,Bengaluru,Corporate,2023-03-20
+C002803,Customer 2803,customer2803@example.com,Kolkata,Consumer,2024-02-29
+C001683,Customer 1683,customer1683@example.com,Mumbai,Consumer,2025-05-24
+C002095,Customer 2095,customer2095@example.com,Tirupati,Premium,2025-06-25
+C004860,Customer 4860,customer4860@example.com,Kolkata,Small Business,2023-05-28
+C003996,Customer 3996,customer3996@example.com,Pune,Corporate,2025-04-14
+C002652,Customer 2652,customer2652@example.com,Bengaluru,Corporate,2024-02-18
+C003594,Customer 3594,customer3594@example.com,Mumbai,Corporate,2025-02-22
+C007780,Customer 7780,customer7780@example.com,Bengaluru,Corporate,2024-05-28
+C000404,Customer 404,customer404@example.com,Pune,Small Business,2023-05-28
+C004755,Customer 4755,customer4755@example.com,Bengaluru,Small Business,2024-05-31
+C004091,Customer 4091,customer4091@example.com,Mumbai,Small Business,2025-04-01
+C002158,Customer 2158,customer2158@example.com,Delhi,Small Business,2024-04-28
+C000964,Customer 964,customer964@example.com,Tirupati,Premium,2025-05-23
+C003788,Customer 3788,customer3788@example.com,Bengaluru,Premium,2023-07-18
+C005228,Customer 5228,customer5228@example.com,Kolkata,Small Business,2025-09-25
+C006123,Customer 6123,customer6123@example.com,Bengaluru,Consumer,2024-04-17
+C007523,Customer 7523,customer7523@example.com,Delhi,Corporate,2025-05-01
+C000239,Customer 239,customer239@example.com,Bengaluru,Premium,2023-11-02
+C002649,Customer 2649,customer2649@example.com,Pune,Consumer,2024-09-24
+C002131,Customer 2131,customer2131@example.com,Bengaluru,Consumer,2025-11-21
+C000929,Customer 929,customer929@example.com,Kolkata,Premium,2023-02-18
+C003480,Customer 3480,customer3480@example.com,Bengaluru,Corporate,2023-11-04
+C005718,Customer 5718,customer5718@example.com,Delhi,Small Business,2024-07-25
+C000690,Customer 690,customer690@example.com,Chennai,Consumer,2025-01-29
+C007003,Customer 7003,customer7003@example.com,Mumbai,Premium,2024-11-04
+C002340,Customer 2340,customer2340@example.com,Bengaluru,Small Business,2025-06-07
+C001387,Customer 1387,customer1387@example.com,Pune,Small Business,2024-05-27
+C003884,Customer 3884,customer3884@example.com,Chennai,Consumer,2023-01-20
+C005326,Customer 5326,customer5326@example.com,Bengaluru,Premium,2025-11-28
+C001575,Customer 1575,customer1575@example.com,Bengaluru,Small Business,2025-10-24
+C005683,Customer 5683,customer5683@example.com,Mumbai,Small Business,2025-01-20
+C000784,Customer 784,customer784@example.com,Bengaluru,Consumer,2024-12-28
+C006779,Customer 6779,customer6779@example.com,Mumbai,Premium,2023-06-21
+C003784,Customer 3784,customer3784@example.com,Hyderabad,Small Business,2025-03-27
+C005730,Customer 5730,customer5730@example.com,Pune,Premium,2024-07-13
+C000901,Customer 901,customer901@example.com,Bengaluru,Small Business,2024-09-25
+C004306,Customer 4306,customer4306@example.com,Chennai,Consumer,2024-10-14
+C005135,Customer 5135,customer5135@example.com,Kolkata,Premium,2024-02-20
+C004121,Customer 4121,customer4121@example.com,Chennai,Corporate,2023-09-21
+C000027,Customer 27,customer27@example.com,Pune,Small Business,2023-10-20
+C005989,Customer 5989,customer5989@example.com,Pune,Consumer,2025-03-08
+C003940,Customer 3940,customer3940@example.com,Delhi,Small Business,2025-11-15
+C003226,Customer 3226,customer3226@example.com,Tirupati,Corporate,2025-09-05
+C005541,Customer 5541,customer5541@example.com,Bengaluru,Small Business,2024-06-20
+C006025,Customer 6025,customer6025@example.com,Bengaluru,Premium,2025-05-10
+C006685,Customer 6685,customer6685@example.com,Pune,Consumer,2024-12-27
+C002416,Customer 2416,customer2416@example.com,Pune,Corporate,2025-10-06
+C001967,Customer 1967,customer1967@example.com,Bengaluru,Small Business,2023-02-13
+C000649,Customer 649,customer649@example.com,Chennai,Premium,2023-08-27
+C005444,Customer 5444,customer5444@example.com,Bengaluru,Corporate,2023-08-22
+C005516,Customer 5516,customer5516@example.com,Mumbai,Consumer,2024-04-08
+C005506,Customer 5506,customer5506@example.com,Bengaluru,Small Business,2025-05-28
+C006326,Customer 6326,customer6326@example.com,Kolkata,Premium,2024-10-30
+C005482,Customer 5482,customer5482@example.com,Bengaluru,Premium,2024-06-26
+C002658,Customer 2658,customer2658@example.com,Pune,Corporate,2023-04-21
+C004643,Customer 4643,customer4643@example.com,Tirupati,Premium,2023-01-18
+C004277,Customer 4277,customer4277@example.com,Chennai,Corporate,2023-08-21
+C000626,Customer 626,customer626@example.com,Delhi,Small Business,2024-07-12
+C003867,Customer 3867,customer3867@example.com,Tirupati,Premium,2023-01-25
+C003759,Customer 3759,customer3759@example.com,Bengaluru,Premium,2023-03-23
+C000188,Customer 188,customer188@example.com,Chennai,Small Business,2023-05-22
+C000816,Customer 816,customer816@example.com,Bengaluru,Premium,2025-11-12
+C007325,Customer 7325,customer7325@example.com,Bengaluru,Small Business,2023-06-08
+C003249,Customer 3249,customer3249@example.com,Bengaluru,Premium,2023-07-20
+C006404,Customer 6404,customer6404@example.com,Delhi,Consumer,2023-12-08
+C005132,Customer 5132,customer5132@example.com,Tirupati,Premium,2023-05-17
+C006029,Customer 6029,customer6029@example.com,Chennai,Small Business,2024-01-08
+C006551,Customer 6551,customer6551@example.com,Mumbai,Small Business,2023-07-01
+C001736,Customer 1736,customer1736@example.com,Mumbai,Consumer,2023-08-05
+C005595,Customer 5595,customer5595@example.com,Delhi,Corporate,2024-11-04
+C000542,Customer 542,customer542@example.com,Pune,Small Business,2023-12-04
+C003712,Customer 3712,customer3712@example.com,Mumbai,Consumer,2024-05-13
+C005195,Customer 5195,customer5195@example.com,Hyderabad,Premium,2024-07-16
+C005659,Customer 5659,customer5659@example.com,Mumbai,Small Business,2023-11-23
+C005198,Customer 5198,customer5198@example.com,Tirupati,Premium,2025-02-26
+C004849,Customer 4849,customer4849@example.com,Bengaluru,Premium,2024-01-20
+C004283,Customer 4283,customer4283@example.com,Kolkata,Premium,2024-12-05
+C000178,Customer 178,customer178@example.com,Delhi,Consumer,2024-05-03
+C007308,Customer 7308,customer7308@example.com,Hyderabad,Consumer,2024-11-17
+C002104,Customer 2104,customer2104@example.com,Mumbai,Premium,2024-10-18
+C007586,Customer 7586,customer7586@example.com,Pune,Premium,2024-11-17
+C007878,Customer 7878,customer7878@example.com,Chennai,Consumer,2025-02-17
+C000630,Customer 630,customer630@example.com,Mumbai,Corporate,2023-12-26
+C007678,Customer 7678,customer7678@example.com,Chennai,Small Business,2024-07-14
+C003936,Customer 3936,customer3936@example.com,Mumbai,Corporate,2024-06-14
+C006036,Customer 6036,customer6036@example.com,Bengaluru,Small Business,2025-03-21
+C006186,Customer 6186,customer6186@example.com,Hyderabad,Premium,2024-04-21
+C006731,Customer 6731,customer6731@example.com,Mumbai,Corporate,2024-05-16
+C006777,Customer 6777,customer6777@example.com,Delhi,Consumer,2025-12-10
+C001048,Customer 1048,customer1048@example.com,Bengaluru,Corporate,2024-10-29
+C003317,Customer 3317,customer3317@example.com,Hyderabad,Consumer,2025-05-12
+C006774,Customer 6774,customer6774@example.com,Hyderabad,Corporate,2024-04-23
+C004528,Customer 4528,customer4528@example.com,Chennai,Premium,2023-05-18
+C001390,Customer 1390,customer1390@example.com,Mumbai,Small Business,2025-09-14
+C003582,Customer 3582,customer3582@example.com,Pune,Consumer,2025-02-12
+C004355,Customer 4355,customer4355@example.com,Bengaluru,Corporate,2025-06-05
+C000330,Customer 330,customer330@example.com,Bengaluru,Premium,2023-02-21
+C002376,Customer 2376,customer2376@example.com,Hyderabad,Premium,2023-11-18
+C007127,Customer 7127,customer7127@example.com,Tirupati,Small Business,2024-05-18
+C000235,Customer 235,customer235@example.com,Bengaluru,Small Business,2025-08-20
+C006879,Customer 6879,customer6879@example.com,Delhi,Small Business,2024-12-27
+C007755,Customer 7755,customer7755@example.com,Bengaluru,Consumer,2025-12-13
+C001782,Customer 1782,customer1782@example.com,Hyderabad,Corporate,2023-06-23
+C002619,Customer 2619,customer2619@example.com,Mumbai,Corporate,2024-07-13
+C007392,Customer 7392,customer7392@example.com,Chennai,Corporate,2024-05-29
+C004329,Customer 4329,customer4329@example.com,Hyderabad,Premium,2024-03-22
+C004591,Customer 4591,customer4591@example.com,Mumbai,Premium,2024-02-24
+C006894,Customer 6894,customer6894@example.com,Delhi,Premium,2024-03-03
+C007234,Customer 7234,customer7234@example.com,Pune,Premium,2024-12-13
+C000854,Customer 854,customer854@example.com,Bengaluru,Consumer,2024-11-22
+C002290,Customer 2290,customer2290@example.com,Hyderabad,Corporate,2024-02-17
+C002477,Customer 2477,customer2477@example.com,Chennai,Corporate,2023-06-25
+C005258,Customer 5258,customer5258@example.com,Hyderabad,Small Business,2024-11-26
+C000442,Customer 442,customer442@example.com,Bengaluru,Small Business,2023-09-22
+C006798,Customer 6798,customer6798@example.com,Delhi,Corporate,2023-03-08
+C002175,Customer 2175,customer2175@example.com,Bengaluru,Premium,2025-10-03
+C007252,Customer 7252,customer7252@example.com,Mumbai,Consumer,2025-02-03
+C001031,Customer 1031,customer1031@example.com,Bengaluru,Corporate,2025-01-26
+C003153,Customer 3153,customer3153@example.com,Chennai,Corporate,2023-02-17
+C003724,Customer 3724,customer3724@example.com,Bengaluru,Premium,2024-09-09
+C001654,Customer 1654,customer1654@example.com,Tirupati,Premium,2025-01-13
+C002511,Customer 2511,customer2511@example.com,Bengaluru,Small Business,2025-01-02
+C006151,Customer 6151,customer6151@example.com,Tirupati,Premium,2024-08-19
+C006118,Customer 6118,customer6118@example.com,Delhi,Consumer,2023-01-22
+C001938,Customer 1938,customer1938@example.com,Bengaluru,Small Business,2023-11-28
+C005768,Customer 5768,customer5768@example.com,Tirupati,Small Business,2024-09-14
+C001998,Customer 1998,customer1998@example.com,Pune,Premium,2024-02-03
+C002773,Customer 2773,customer2773@example.com,Kolkata,Consumer,2023-02-14
+C005294,Customer 5294,customer5294@example.com,Delhi,Consumer,2025-11-12
+C002333,Customer 2333,customer2333@example.com,Chennai,Small Business,2023-11-07
+C003314,Customer 3314,customer3314@example.com,Kolkata,Small Business,2025-08-17
+C005091,Customer 5091,customer5091@example.com,Mumbai,Corporate,2025-06-24
+C003753,Customer 3753,customer3753@example.com,Bengaluru,Premium,2024-11-17
+C007179,Customer 7179,customer7179@example.com,Mumbai,Consumer,2025-05-05
+C004174,Customer 4174,customer4174@example.com,Chennai,Small Business,2025-05-23
+C001119,Customer 1119,customer1119@example.com,Bengaluru,Consumer,2025-02-24
+C000606,Customer 606,customer606@example.com,Tirupati,Premium,2025-03-19
+C005945,Customer 5945,customer5945@example.com,Delhi,Small Business,2023-02-20
+C005299,Customer 5299,customer5299@example.com,Chennai,Corporate,2024-02-11
+C005511,Customer 5511,customer5511@example.com,Pune,Small Business,2025-11-22
+C003250,Customer 3250,customer3250@example.com,Tirupati,Premium,2025-05-15
+C007057,Customer 7057,customer7057@example.com,Hyderabad,Consumer,2023-02-04
+C002224,Customer 2224,customer2224@example.com,Tirupati,Premium,2023-11-06
+C001146,Customer 1146,customer1146@example.com,Delhi,Premium,2025-01-03
+C003177,Customer 3177,customer3177@example.com,Hyderabad,Corporate,2024-07-29
+C000958,Customer 958,customer958@example.com,Mumbai,Premium,2024-06-14
+C007971,Customer 7971,customer7971@example.com,Tirupati,Corporate,2025-01-26
+C006903,Customer 6903,customer6903@example.com,Bengaluru,Consumer,2023-02-06
+C005677,Customer 5677,customer5677@example.com,Hyderabad,Corporate,2023-06-02
+C002194,Customer 2194,customer2194@example.com,Bengaluru,Premium,2023-12-15
+C001908,Customer 1908,customer1908@example.com,Kolkata,Consumer,2025-09-20
+C002368,Customer 2368,customer2368@example.com,Bengaluru,Small Business,2025-01-26
+C005209,Customer 5209,customer5209@example.com,Mumbai,Corporate,2024-12-02
+C005300,Customer 5300,customer5300@example.com,Bengaluru,Small Business,2024-01-17
+C007430,Customer 7430,customer7430@example.com,Kolkata,Consumer,2023-03-15
+C006371,Customer 6371,customer6371@example.com,Bengaluru,Small Business,2025-06-25
+C004496,Customer 4496,customer4496@example.com,Hyderabad,Small Business,2024-12-03
+C006906,Customer 6906,customer6906@example.com,Bengaluru,Premium,2024-10-15
+C002581,Customer 2581,customer2581@example.com,Pune,Consumer,2023-12-18
+C004601,Customer 4601,customer4601@example.com,Bengaluru,Premium,2025-04-12
+C003392,Customer 3392,customer3392@example.com,Delhi,Consumer,2025-08-22
+C000108,Customer 108,customer108@example.com,Tirupati,Premium,2023-11-29
+C006163,Customer 6163,customer6163@example.com,Kolkata,Consumer,2024-02-05
+C004566,Customer 4566,customer4566@example.com,Chennai,Premium,2024-10-03
+C006421,Customer 6421,customer6421@example.com,Mumbai,Premium,2024-02-28
+C006615,Customer 6615,customer6615@example.com,Bengaluru,Corporate,2023-02-18
+C005011,Customer 5011,customer5011@example.com,Kolkata,Corporate,2025-08-11
+C003668,Customer 3668,customer3668@example.com,Bengaluru,Consumer,2023-12-29
+C000601,Customer 601,customer601@example.com,Chennai,Small Business,2025-09-18
+C001921,Customer 1921,customer1921@example.com,Mumbai,Small Business,2024-07-28
+C001338,Customer 1338,customer1338@example.com,Mumbai,Small Business,2025-07-17
+C005755,Customer 5755,customer5755@example.com,Chennai,Small Business,2025-06-15
+C003386,Customer 3386,customer3386@example.com,Mumbai,Small Business,2023-02-16
+C007694,Customer 7694,customer7694@example.com,Hyderabad,Small Business,2023-05-03
+C006816,Customer 6816,customer6816@example.com,Pune,Small Business,2025-06-27
+C005691,Customer 5691,customer5691@example.com,Bengaluru,Consumer,2024-03-25
+C002187,Customer 2187,customer2187@example.com,Mumbai,Small Business,2024-07-31
+C001359,Customer 1359,customer1359@example.com,Chennai,Small Business,2024-02-22
+C005962,Customer 5962,customer5962@example.com,Kolkata,Corporate,2023-12-13
+C007973,Customer 7973,customer7973@example.com,Chennai,Small Business,2024-08-01
+C006420,Customer 6420,customer6420@example.com,Tirupati,Consumer,2023-10-05
+C004383,Customer 4383,customer4383@example.com,Delhi,Premium,2025-09-19
+C006746,Customer 6746,customer6746@example.com,Kolkata,Premium,2023-02-08
+C004403,Customer 4403,customer4403@example.com,Bengaluru,Small Business,2025-10-14
+C007069,Customer 7069,customer7069@example.com,Bengaluru,Corporate,2023-01-19
+C005791,Customer 5791,customer5791@example.com,Bengaluru,Consumer,2023-11-26
+C001994,Customer 1994,customer1994@example.com,Delhi,Small Business,2023-04-23
+C005288,Customer 5288,customer5288@example.com,Bengaluru,Corporate,2025-07-22
+C001730,Customer 1730,customer1730@example.com,Pune,Consumer,2023-02-01
+C003652,Customer 3652,customer3652@example.com,Delhi,Consumer,2025-09-30
+C003145,Customer 3145,customer3145@example.com,Tirupati,Consumer,2023-02-22
+C007534,Customer 7534,customer7534@example.com,Kolkata,Premium,2025-05-12
+C002974,Customer 2974,customer2974@example.com,Chennai,Consumer,2023-07-30
+C000789,Customer 789,customer789@example.com,Bengaluru,Corporate,2025-10-21
+C004423,Customer 4423,customer4423@example.com,Delhi,Consumer,2024-07-30
+C001335,Customer 1335,customer1335@example.com,Bengaluru,Small Business,2025-09-13
+C002032,Customer 2032,customer2032@example.com,Delhi,Small Business,2024-07-09
+C003048,Customer 3048,customer3048@example.com,Chennai,Small Business,2024-08-17
+C000182,Customer 182,customer182@example.com,Hyderabad,Consumer,2023-02-22
+C000140,Customer 140,customer140@example.com,Bengaluru,Premium,2025-08-31
+C006969,Customer 6969,customer6969@example.com,Pune,Small Business,2023-05-10
+C004713,Customer 4713,customer4713@example.com,Bengaluru,Small Business,2023-11-29
+C002140,Customer 2140,customer2140@example.com,Chennai,Small Business,2024-08-10
+C002463,Customer 2463,customer2463@example.com,Bengaluru,Small Business,2025-10-11
+C004104,Customer 4104,customer4104@example.com,Mumbai,Premium,2024-06-23
+C000511,Customer 511,customer511@example.com,Mumbai,Consumer,2025-07-04
+C003933,Customer 3933,customer3933@example.com,Bengaluru,Small Business,2025-07-02
+C003466,Customer 3466,customer3466@example.com,Tirupati,Premium,2024-06-11
+C004048,Customer 4048,customer4048@example.com,Delhi,Corporate,2024-05-11
+C003950,Customer 3950,customer3950@example.com,Hyderabad,Consumer,2023-02-13
+C005160,Customer 5160,customer5160@example.com,Bengaluru,Premium,2023-12-18
+C002152,Customer 2152,customer2152@example.com,Mumbai,Corporate,2025-03-23
+C001797,Customer 1797,customer1797@example.com,Mumbai,Premium,2024-11-09
+C000599,Customer 599,customer599@example.com,Bengaluru,Premium,2025-07-30
+C004235,Customer 4235,customer4235@example.com,Tirupati,Premium,2025-07-09
+C001931,Customer 1931,customer1931@example.com,Bengaluru,Small Business,2023-03-24
+C007955,Customer 7955,customer7955@example.com,Delhi,Small Business,2025-02-20
+C000925,Customer 925,customer925@example.com,Bengaluru,Corporate,2024-09-14
+C003523,Customer 3523,customer3523@example.com,Chennai,Corporate,2024-08-13
+C006689,Customer 6689,customer6689@example.com,Tirupati,Premium,2023-06-07
+C005126,Customer 5126,customer5126@example.com,Pune,Small Business,2025-03-11
+C007130,Customer 7130,customer7130@example.com,Tirupati,Small Business,2024-11-13
+C003428,Customer 3428,customer3428@example.com,Hyderabad,Corporate,2023-09-09
+C005139,Customer 5139,customer5139@example.com,Bengaluru,Corporate,2023-08-11
+C003047,Customer 3047,customer3047@example.com,Tirupati,Premium,2025-09-03
+C008001,Customer 8001,customer8001@example.com,Bengaluru,Premium,2025-05-17
+C008002,Customer 8002,customer8002@example.com,Bengaluru,Corporate,2025-08-08
+C008003,Customer 8003,customer8003@example.com,Bengaluru,Corporate,2024-04-17
+C008004,Customer 8004,customer8004@example.com,Bengaluru,Consumer,2025-03-15
+C008005,Customer 8005,customer8005@example.com,Bengaluru,Corporate,2023-12-19
+C008006,Customer 8006,customer8006@example.com,Pune,Corporate,2023-05-09
+C008007,Customer 8007,customer8007@example.com,Mumbai,Consumer,2024-06-05
+C008008,Customer 8008,customer8008@example.com,Hyderabad,Small Business,2025-05-03
+C008009,Customer 8009,customer8009@example.com,Bengaluru,Corporate,2025-02-02
+C008010,Customer 8010,customer8010@example.com,Bengaluru,Small Business,2025-07-18
+C008011,Customer 8011,customer8011@example.com,Mumbai,Small Business,2023-02-07
+C008012,Customer 8012,customer8012@example.com,Chennai,Corporate,2023-04-19
+C008013,Customer 8013,customer8013@example.com,Chennai,Premium,2024-07-13
+C008014,Customer 8014,customer8014@example.com,Bengaluru,Premium,2024-08-05
+C008015,Customer 8015,customer8015@example.com,Chennai,Small Business,2023-05-18
+C008016,Customer 8016,customer8016@example.com,Bengaluru,Premium,2025-11-14
+C008017,Customer 8017,customer8017@example.com,Bengaluru,Premium,2023-11-01
+C008018,Customer 8018,customer8018@example.com,Bengaluru,Premium,2023-12-17
+C008019,Customer 8019,customer8019@example.com,Chennai,Consumer,2024-11-26
+C008020,Customer 8020,customer8020@example.com,Hyderabad,Small Business,2025-05-14
+C008021,Customer 8021,customer8021@example.com,Kolkata,Consumer,2024-12-02
+C008022,Customer 8022,customer8022@example.com,Delhi,Corporate,2025-10-16
+C008023,Customer 8023,customer8023@example.com,Hyderabad,Consumer,2024-02-24
+C008024,Customer 8024,customer8024@example.com,Kolkata,Consumer,2023-12-18
+C008025,Customer 8025,customer8025@example.com,Bengaluru,Consumer,2023-01-05
+C008026,Customer 8026,customer8026@example.com,Hyderabad,Consumer,2023-01-18
+C008027,Customer 8027,customer8027@example.com,Pune,Premium,2023-02-19
+C008028,Customer 8028,customer8028@example.com,Chennai,Small Business,2024-10-09
+C008029,Customer 8029,customer8029@example.com,Hyderabad,Premium,2025-01-24
+C008030,Customer 8030,customer8030@example.com,Bengaluru,Small Business,2023-10-19
+C008031,Customer 8031,customer8031@example.com,Chennai,Consumer,2025-01-10
+C008032,Customer 8032,customer8032@example.com,Mumbai,Small Business,2025-03-15
+C008033,Customer 8033,customer8033@example.com,Bengaluru,Small Business,2025-09-01
+C008034,Customer 8034,customer8034@example.com,Pune,Corporate,2025-02-02
+C008035,Customer 8035,customer8035@example.com,Bengaluru,Premium,2024-07-26
+C008036,Customer 8036,customer8036@example.com,Bengaluru,Premium,2025-09-03
+C008037,Customer 8037,customer8037@example.com,Bengaluru,Premium,2023-12-08
+C008038,Customer 8038,customer8038@example.com,Bengaluru,Consumer,2023-12-02
+C008039,Customer 8039,customer8039@example.com,Delhi,Small Business,2024-06-21
+C008040,Customer 8040,customer8040@example.com,Bengaluru,Small Business,2024-06-11
+C008041,Customer 8041,customer8041@example.com,Mumbai,Consumer,2023-06-07
+C008042,Customer 8042,customer8042@example.com,Bengaluru,Consumer,2024-07-11
+C008043,Customer 8043,customer8043@example.com,Bengaluru,Consumer,2025-11-23
+C008044,Customer 8044,customer8044@example.com,Bengaluru,Consumer,2024-05-15
+C008045,Customer 8045,customer8045@example.com,Tirupati,Consumer,2024-08-28
+C008046,Customer 8046,customer8046@example.com,Bengaluru,Corporate,2024-11-27
+C008047,Customer 8047,customer8047@example.com,Bengaluru,Premium,2024-04-08
+C008048,Customer 8048,customer8048@example.com,Tirupati,Corporate,2023-12-29
+C008049,Customer 8049,customer8049@example.com,Tirupati,Corporate,2025-04-27
+C008050,Customer 8050,customer8050@example.com,Bengaluru,Consumer,2025-03-17
+C008051,Customer 8051,customer8051@example.com,Chennai,Small Business,2023-07-15
+C008052,Customer 8052,customer8052@example.com,Bengaluru,Consumer,2024-11-10
+C008053,Customer 8053,customer8053@example.com,Bengaluru,Corporate,2024-05-11
+C008054,Customer 8054,customer8054@example.com,Bengaluru,Consumer,2025-06-25
+C008055,Customer 8055,customer8055@example.com,Bengaluru,Consumer,2024-05-25
+C008056,Customer 8056,customer8056@example.com,Bengaluru,Premium,2025-09-07
+C008057,Customer 8057,customer8057@example.com,Mumbai,Consumer,2025-07-10
+C008058,Customer 8058,customer8058@example.com,Bengaluru,Small Business,2025-01-14
+C008059,Customer 8059,customer8059@example.com,Delhi,Premium,2023-09-27
+C008060,Customer 8060,customer8060@example.com,Delhi,Small Business,2023-11-23
+C008061,Customer 8061,customer8061@example.com,Chennai,Premium,2024-09-19
+C008062,Customer 8062,customer8062@example.com,Bengaluru,Consumer,2023-01-06
+C008063,Customer 8063,customer8063@example.com,Hyderabad,Premium,2025-02-23
+C008064,Customer 8064,customer8064@example.com,Chennai,Small Business,2025-04-19
+C008065,Customer 8065,customer8065@example.com,Mumbai,Small Business,2025-09-06
+C008066,Customer 8066,customer8066@example.com,Bengaluru,Corporate,2025-03-09
+C008067,Customer 8067,customer8067@example.com,Bengaluru,Premium,2024-01-01
+C008068,Customer 8068,customer8068@example.com,Chennai,Small Business,2023-05-15
+C008069,Customer 8069,customer8069@example.com,Bengaluru,Consumer,2023-04-06
+C008070,Customer 8070,customer8070@example.com,Bengaluru,Premium,2023-04-24
+C008071,Customer 8071,customer8071@example.com,Pune,Premium,2024-11-10
+C008072,Customer 8072,customer8072@example.com,Mumbai,Corporate,2024-10-26
+C008073,Customer 8073,customer8073@example.com,Bengaluru,Consumer,2023-02-27
+C008074,Customer 8074,customer8074@example.com,Pune,Premium,2024-06-24
+C008075,Customer 8075,customer8075@example.com,Hyderabad,Premium,2023-07-08
+C008076,Customer 8076,customer8076@example.com,Mumbai,Corporate,2023-05-20
+C008077,Customer 8077,customer8077@example.com,Chennai,Premium,2025-02-26
+C008078,Customer 8078,customer8078@example.com,Mumbai,Corporate,2023-01-02
+C008079,Customer 8079,customer8079@example.com,Mumbai,Consumer,2024-01-22
+C008080,Customer 8080,customer8080@example.com,Bengaluru,Premium,2025-09-29
+C008081,Customer 8081,customer8081@example.com,Tirupati,Corporate,2023-03-26
+C008082,Customer 8082,customer8082@example.com,Bengaluru,Small Business,2024-02-09
+C008083,Customer 8083,customer8083@example.com,Bengaluru,Premium,2024-05-03
+C008084,Customer 8084,customer8084@example.com,Tirupati,Small Business,2023-07-04
+C008085,Customer 8085,customer8085@example.com,Chennai,Premium,2024-12-19
+C008086,Customer 8086,customer8086@example.com,Delhi,Consumer,2025-05-03
+C008087,Customer 8087,customer8087@example.com,Tirupati,Premium,2024-11-21
+C008088,Customer 8088,customer8088@example.com,Hyderabad,Consumer,2024-09-27
+C008089,Customer 8089,customer8089@example.com,Hyderabad,Consumer,2025-07-27
+C008090,Customer 8090,customer8090@example.com,Bengaluru,Corporate,2023-05-28
+C008091,Customer 8091,customer8091@example.com,Tirupati,Consumer,2024-04-03
+C008092,Customer 8092,customer8092@example.com,Mumbai,Premium,2024-03-20
+C008093,Customer 8093,customer8093@example.com,Bengaluru,Premium,2024-04-25
+C008094,Customer 8094,customer8094@example.com,Chennai,Corporate,2023-02-28
+C008095,Customer 8095,customer8095@example.com,Bengaluru,Premium,2024-11-03
+C008096,Customer 8096,customer8096@example.com,Bengaluru,Premium,2023-02-03
+C008097,Customer 8097,customer8097@example.com,Chennai,Corporate,2025-05-09
+C008098,Customer 8098,customer8098@example.com,Bengaluru,Consumer,2023-02-08
+C008099,Customer 8099,customer8099@example.com,Bengaluru,Small Business,2023-06-23
+C008100,Customer 8100,customer8100@example.com,Bengaluru,Corporate,2025-10-20

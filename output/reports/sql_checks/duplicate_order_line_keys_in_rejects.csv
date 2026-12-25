@@ -1,0 +1,3 @@
+rejection_reason,rows,business_keys
+DUPLICATE_EXACT,639,639
+DUPLICATE_CONFLICT,513,256

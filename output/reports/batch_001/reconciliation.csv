@@ -1,0 +1,6 @@
+batch_id,dataset,source_rows,accepted,rejected,new,changed,unchanged
+batch_001,orders,120843,119088,1755,119088,0,0
+batch_001,customers,8030,8000,30,8000,0,0
+batch_001,products,507,500,7,500,0,0
+batch_001,payments,60915,60673,242,60673,0,0
+batch_001,deliveries,55620,55444,176,55444,0,0

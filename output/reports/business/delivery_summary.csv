@@ -1,0 +1,14 @@
+delivery_status,courier_partner,orders,avg_delivery_days,min_days,max_days
+DELIVERED,BlueDart,13646,4.0,1,7
+DELIVERED,DTDC,13508,4.01,1,7
+DELIVERED,Delhivery,13406,4.02,1,7
+DELIVERED,Ecom Express,13820,4.02,1,7
+IN_TRANSIT,BlueDart,759,,,
+IN_TRANSIT,DTDC,738,,,
+IN_TRANSIT,Delhivery,685,,,
+IN_TRANSIT,Ecom Express,739,,,
+NO_DELIVERY_RECORD,,1393,,,
+RETURNED,BlueDart,433,3.93,1,7
+RETURNED,DTDC,406,3.97,1,7
+RETURNED,Delhivery,435,3.91,1,7
+RETURNED,Ecom Express,414,3.82,1,7

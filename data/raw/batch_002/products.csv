@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,list_price,active_flag
+PR00001,Toys item 1,Toys,Orbit,4447.82,N
+PR00002,Sports item 2,Sports,Indus,4251.39,Y
+PR00003,Toys item 3,Toys,Indus,514.98,Y
+PR00004,Books item 4,Books,Nova,3405.39,Y
+PR00005,Toys item 5,Toys,Nova,1912.18,Y
+PR00006,Books item 6,Books,Lotus,3870.81,Y
+PR00007,Toys item 7,Toys,Apex,1515.18,Y
+PR00008,Books item 8,Books,Orbit,1014.12,Y
+PR00009,Electronics item 9,Electronics,Acme,3094.22,Y
+PR00010,Home item 10,Home,Kiran,4727.63,N
+PR00011,Books item 11,Books,Lotus,1021.57,Y
+PR00012,Grocery item 12,Grocery,Zenith,679.56,Y
+PR00013,Fashion item 13,Fashion,Kiran,1257.19,Y
+PR00014,Electronics item 14,Electronics,Indus,155.19,Y
+PR00015,Toys item 15,Toys,Orbit,2135.60,Y
+PR00016,Sports item 16,Sports,Indus,3953.52,Y
+PR00017,Fashion item 17,Fashion,Lotus,233.85,Y
+PR00018,Electronics item 18,Electronics,Nova,2014.98,Y
+PR00019,Home item 19,Home,Apex,94.12,Y
+PR00020,Home item 20,Home,Apex,1775.81,Y

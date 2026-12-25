@@ -1,0 +1,11 @@
+customer_id,customer_name,city,customer_segment,effective_start_date,effective_end_date,is_current
+C000027,Customer 27,Pune,Premium,2026-11-01,2026-11-30,False
+C000027,Customer 27,Pune,Small Business,2026-12-01,9999-12-31,True
+C000040,Customer 40,Delhi,Corporate,2026-11-01,2026-11-30,False
+C000040,Customer 40,Delhi,Consumer,2026-12-01,9999-12-31,True
+C000108,Customer 108,Tirupati,Corporate,2026-11-01,2026-11-30,False
+C000108,Customer 108,Tirupati,Premium,2026-12-01,9999-12-31,True
+C000140,Customer 140,Bengaluru,Corporate,2026-11-01,2026-11-30,False
+C000140,Customer 140,Bengaluru,Premium,2026-12-01,9999-12-31,True
+C000178,Customer 178,Delhi,Corporate,2026-11-01,2026-11-30,False
+C000178,Customer 178,Delhi,Consumer,2026-12-01,9999-12-31,True

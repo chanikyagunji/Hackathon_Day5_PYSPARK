@@ -1,0 +1,65 @@
+2026-12-25 14:59:37,745 INFO === batch_001: ingest, validate, merge ===
+2026-12-25 14:59:59,652 INFO batch_001 orders     source=120843 accepted=119088 rejected=1755
+2026-12-25 15:00:07,177 INFO batch_001 orders     new=119088 changed=0 unchanged=0
+2026-12-25 15:00:09,332 INFO batch_001 customers  source=8030 accepted=8000 rejected=30
+2026-12-25 15:00:11,050 INFO batch_001 customers  new=8000 changed=0 unchanged=0
+2026-12-25 15:00:11,711 INFO batch_001 customer history {'inserted': 8000, 'expired': 0}
+2026-12-25 15:00:13,682 INFO batch_001 products   source=507 accepted=500 rejected=7
+2026-12-25 15:00:15,060 INFO batch_001 products   new=500 changed=0 unchanged=0
+2026-12-25 15:00:18,206 INFO batch_001 payments   source=60915 accepted=60673 rejected=242
+2026-12-25 15:00:20,108 INFO batch_001 payments   new=60673 changed=0 unchanged=0
+2026-12-25 15:00:22,965 INFO batch_001 deliveries source=55620 accepted=55444 rejected=176
+2026-12-25 15:00:24,861 INFO batch_001 deliveries new=55444 changed=0 unchanged=0
+2026-12-25 15:00:24,865 INFO === building curated outputs ===
+2026-12-25 15:00:44,680 INFO check fact_rows_equal_silver_lines     PASS expected=119088 actual=119088
+2026-12-25 15:00:44,680 INFO check net_sales_fact                   PASS expected=522222499.08 actual=522222499.08
+2026-12-25 15:00:44,680 INFO check net_sales_daily                  PASS expected=522222499.08 actual=522222499.08
+2026-12-25 15:00:44,680 INFO check net_sales_monthly                PASS expected=522222499.08 actual=522222499.08
+2026-12-25 15:00:44,680 INFO check net_sales_category_channel       PASS expected=522222499.08 actual=522222499.08
+2026-12-25 15:00:44,680 INFO check net_sales_order_grain            PASS expected=522222499.08 actual=522222499.08
+2026-12-25 15:00:44,680 INFO check order_grain_is_unique            PASS expected=56594 actual=56594
+2026-12-25 15:00:53,893 INFO batch_001 committed, watermark=2026-10-31
+2026-12-25 15:00:53,895 INFO === batch_002: ingest, validate, merge ===
+2026-12-25 15:00:56,413 INFO batch_002 orders     source=8509 accepted=8392 rejected=117
+2026-12-25 15:00:59,669 INFO batch_002 orders     new=7942 changed=150 unchanged=300
+2026-12-25 15:01:00,901 INFO batch_002 customers  source=400 accepted=400 rejected=0
+2026-12-25 15:01:02,103 INFO batch_002 customers  new=100 changed=300 unchanged=0
+2026-12-25 15:01:03,414 INFO batch_002 customer history {'inserted': 400, 'expired': 300}
+2026-12-25 15:01:05,258 INFO batch_002 products   source=20 accepted=20 rejected=0
+2026-12-25 15:01:06,130 INFO batch_002 products   new=0 changed=0 unchanged=20
+2026-12-25 15:01:07,634 INFO batch_002 payments   source=4147 accepted=4131 rejected=16
+2026-12-25 15:01:09,027 INFO batch_002 payments   new=4131 changed=0 unchanged=0
+2026-12-25 15:01:10,554 INFO batch_002 deliveries source=3737 accepted=3726 rejected=11
+2026-12-25 15:01:12,023 INFO batch_002 deliveries new=3726 changed=0 unchanged=0
+2026-12-25 15:01:12,025 INFO === building curated outputs ===
+2026-12-25 15:01:29,656 INFO check fact_rows_equal_silver_lines     PASS expected=127030 actual=127030
+2026-12-25 15:01:29,656 INFO check net_sales_fact                   PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:01:29,656 INFO check net_sales_daily                  PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:01:29,656 INFO check net_sales_monthly                PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:01:29,656 INFO check net_sales_category_channel       PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:01:29,656 INFO check net_sales_order_grain            PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:01:29,656 INFO check order_grain_is_unique            PASS expected=60382 actual=60382
+2026-12-25 15:01:37,199 INFO batch_002 committed, watermark=2026-11-30
+2026-12-25 15:01:44,362 INFO batch_001 already processed with identical input, skipping (use --force to replay)
+2026-12-25 15:01:44,363 INFO batch_002 already processed with identical input, skipping (use --force to replay)
+2026-12-25 15:01:51,891 INFO === batch_001: ingest, validate, merge ===
+2026-12-25 15:02:13,722 INFO batch_001 orders     source=120843 accepted=119088 rejected=1755
+2026-12-25 15:02:18,431 INFO batch_001 orders     new=0 changed=0 unchanged=119088
+2026-12-25 15:02:20,495 INFO batch_001 customers  source=8030 accepted=8000 rejected=30
+2026-12-25 15:02:21,779 INFO batch_001 customers  new=0 changed=0 unchanged=8000
+2026-12-25 15:02:22,045 INFO batch_001 customer history {'inserted': 0, 'expired': 0, 'skipped_out_of_order': True}
+2026-12-25 15:02:24,609 INFO batch_001 products   source=507 accepted=500 rejected=7
+2026-12-25 15:02:25,604 INFO batch_001 products   new=0 changed=0 unchanged=500
+2026-12-25 15:02:28,950 INFO batch_001 payments   source=60915 accepted=60673 rejected=242
+2026-12-25 15:02:30,518 INFO batch_001 payments   new=0 changed=0 unchanged=60673
+2026-12-25 15:02:33,450 INFO batch_001 deliveries source=55620 accepted=55444 rejected=176
+2026-12-25 15:02:34,985 INFO batch_001 deliveries new=0 changed=0 unchanged=55444
+2026-12-25 15:02:34,988 INFO === building curated outputs ===
+2026-12-25 15:02:57,630 INFO check fact_rows_equal_silver_lines     PASS expected=127030 actual=127030
+2026-12-25 15:02:57,630 INFO check net_sales_fact                   PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:02:57,630 INFO check net_sales_daily                  PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:02:57,630 INFO check net_sales_monthly                PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:02:57,630 INFO check net_sales_category_channel       PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:02:57,630 INFO check net_sales_order_grain            PASS expected=557323001.66 actual=557323001.66
+2026-12-25 15:02:57,630 INFO check order_grain_is_unique            PASS expected=60382 actual=60382
+2026-12-25 15:03:06,018 INFO batch_001 committed, watermark=2026-11-30

@@ -1,0 +1,149 @@
+== Physical Plan ==
+* HashAggregate (27)
++- Exchange (26)
+   +- * HashAggregate (25)
+      +- * Project (24)
+         +- * BroadcastHashJoin LeftOuter BuildRight (23)
+            :- * Project (16)
+            :  +- * BroadcastHashJoin LeftOuter BuildRight (15)
+            :     :- * Project (8)
+            :     :  +- * Filter (7)
+            :     :     +- InMemoryTableScan (1)
+            :     :           +- InMemoryRelation (2)
+            :     :                 +- * Project (6)
+            :     :                    +- * Project (5)
+            :     :                       +- * ColumnarToRow (4)
+            :     :                          +- Scan parquet  (3)
+            :     +- BroadcastExchange (14)
+            :        +- * Filter (13)
+            :           +- InMemoryTableScan (9)
+            :                 +- InMemoryRelation (10)
+            :                       +- * ColumnarToRow (12)
+            :                          +- Scan parquet  (11)
+            +- BroadcastExchange (22)
+               +- * Filter (21)
+                  +- InMemoryTableScan (17)
+                        +- InMemoryRelation (18)
+                              +- * ColumnarToRow (20)
+                                 +- Scan parquet  (19)
+
+
+(1) InMemoryTableScan
+Output [4]: [customer_id#3, net_sales#47, order_month#48, product_id#1]
+Arguments: [customer_id#3, net_sales#47, order_month#48, product_id#1], [isnotnull(order_month#48), (order_month#48 = 2026-10)]
+
+(2) InMemoryRelation
+Arguments: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, order_month#48, gross_amount#45, discount_amount#46, net_sales#47], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(3) Scan parquet 
+Output [10]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, order_month#11]
+Batched: true
+Location: InMemoryFileIndex [file:/home/claude/hackathon_day5_pyspark/output/silver/orders]
+ReadSchema: struct<order_id:string,product_id:string,order_date:date,customer_id:string,quantity:int,unit_price:decimal(12,2),discount:decimal(12,2),channel:string,city:string>
+
+(4) ColumnarToRow [codegen id : 1]
+Input [10]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, order_month#11]
+
+(5) Project [codegen id : 1]
+Output [11]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, cast((cast(quantity#4 as decimal(10,0)) * unit_price#5) as decimal(18,2)) AS gross_amount#45, cast(discount#6 as decimal(18,2)) AS discount_amount#46]
+Input [10]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, order_month#11]
+
+(6) Project [codegen id : 1]
+Output [13]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, date_format(cast(order_date#2 as timestamp), yyyy-MM, Some(UTC)) AS order_month#48, gross_amount#45, discount_amount#46, cast((gross_amount#45 - discount_amount#46) as decimal(18,2)) AS net_sales#47]
+Input [11]: [order_id#0, product_id#1, order_date#2, customer_id#3, quantity#4, unit_price#5, discount#6, channel#7, city#8, gross_amount#45, discount_amount#46]
+
+(7) Filter [codegen id : 3]
+Input [4]: [customer_id#3, net_sales#47, order_month#48, product_id#1]
+Condition : (isnotnull(order_month#48) AND (order_month#48 = 2026-10))
+
+(8) Project [codegen id : 3]
+Output [3]: [customer_id#3, product_id#1, net_sales#47]
+Input [4]: [customer_id#3, net_sales#47, order_month#48, product_id#1]
+
+(9) InMemoryTableScan
+Output [2]: [customer_id#12, customer_segment#16]
+Arguments: [customer_id#12, customer_segment#16], [isnotnull(customer_id#12)]
+
+(10) InMemoryRelation
+Arguments: [customer_id#12, customer_name#13, email#14, customer_segment#16, registration_date#17], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(11) Scan parquet 
+Output [5]: [customer_id#12, customer_name#13, email#14, customer_segment#16, registration_date#17]
+Batched: true
+Location: InMemoryFileIndex [file:/home/claude/hackathon_day5_pyspark/output/silver/customers]
+ReadSchema: struct<customer_id:string,customer_name:string,email:string,customer_segment:string,registration_date:date>
+
+(12) ColumnarToRow [codegen id : 1]
+Input [5]: [customer_id#12, customer_name#13, email#14, customer_segment#16, registration_date#17]
+
+(13) Filter [codegen id : 1]
+Input [2]: [customer_id#12, customer_segment#16]
+Condition : isnotnull(customer_id#12)
+
+(14) BroadcastExchange
+Input [2]: [customer_id#12, customer_segment#16]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1974]
+
+(15) BroadcastHashJoin [codegen id : 3]
+Left keys [1]: [customer_id#3]
+Right keys [1]: [customer_id#12]
+Join type: LeftOuter
+Join condition: None
+
+(16) Project [codegen id : 3]
+Output [3]: [product_id#1, net_sales#47, customer_segment#16]
+Input [5]: [customer_id#3, product_id#1, net_sales#47, customer_id#12, customer_segment#16]
+
+(17) InMemoryTableScan
+Output [2]: [product_id#20, category#22]
+Arguments: [product_id#20, category#22], [isnotnull(product_id#20)]
+
+(18) InMemoryRelation
+Arguments: [product_id#20, product_name#21, category#22, brand#23, list_price#24, active_flag#25], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(19) Scan parquet 
+Output [6]: [product_id#20, product_name#21, category#22, brand#23, list_price#24, active_flag#25]
+Batched: true
+Location: InMemoryFileIndex [file:/home/claude/hackathon_day5_pyspark/output/silver/products]
+ReadSchema: struct<product_id:string,product_name:string,category:string,brand:string,list_price:decimal(12,2),active_flag:boolean>
+
+(20) ColumnarToRow [codegen id : 1]
+Input [6]: [product_id#20, product_name#21, category#22, brand#23, list_price#24, active_flag#25]
+
+(21) Filter [codegen id : 2]
+Input [2]: [product_id#20, category#22]
+Condition : isnotnull(product_id#20)
+
+(22) BroadcastExchange
+Input [2]: [product_id#20, category#22]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1981]
+
+(23) BroadcastHashJoin [codegen id : 3]
+Left keys [1]: [product_id#1]
+Right keys [1]: [product_id#20]
+Join type: LeftOuter
+Join condition: None
+
+(24) Project [codegen id : 3]
+Output [3]: [net_sales#47, customer_segment#16, category#22]
+Input [5]: [product_id#1, net_sales#47, customer_segment#16, product_id#20, category#22]
+
+(25) HashAggregate [codegen id : 3]
+Input [3]: [net_sales#47, customer_segment#16, category#22]
+Keys [2]: [category#22, customer_segment#16]
+Functions [1]: [partial_sum(net_sales#47)]
+Aggregate Attributes [2]: [sum#9143, isEmpty#9144]
+Results [4]: [category#22, customer_segment#16, sum#9145, isEmpty#9146]
+
+(26) Exchange
+Input [4]: [category#22, customer_segment#16, sum#9145, isEmpty#9146]
+Arguments: hashpartitioning(category#22, customer_segment#16, 8), ENSURE_REQUIREMENTS, [plan_id=1987]
+
+(27) HashAggregate [codegen id : 4]
+Input [4]: [category#22, customer_segment#16, sum#9145, isEmpty#9146]
+Keys [2]: [category#22, customer_segment#16]
+Functions [1]: [sum(net_sales#47)]
+Aggregate Attributes [1]: [sum(net_sales#47)#5104]
+Results [3]: [category#22, customer_segment#16, sum(net_sales#47)#5104 AS net_sales#5098]
+
+

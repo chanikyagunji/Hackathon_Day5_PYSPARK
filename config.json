@@ -1,0 +1,12 @@
+{
+  "raw_dir": "data/raw",
+  "output_dir": "output",
+  "log_dir": "logs",
+  "master": "local[*]",
+  "shuffle_partitions": 8,
+  "driver_memory": "2g",
+  "batches": {
+    "batch_001": {"as_of_date": "2026-11-01"},
+    "batch_002": {"as_of_date": "2026-12-01"}
+  }
+}
